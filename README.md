@@ -59,7 +59,25 @@ Shop Bot — это Telegram-бот для автоматизации прода
 
 ## Запуск проекта
 
-```bash
+
 git clone https://github.com/QDE-solutions/shop-bot.git
 cd shop-bot
 pip install -r requirements.txt
+
+
+О компании
+
+QDE Solutions занимается разработкой Telegram-ботов, сайтов, мобильных приложений, поддержкой существующих проектов и кибербезопасностью.
+
+Мы помогаем бизнесу автоматизировать процессы, принимать заявки, обрабатывать заказы и запускать цифровые продукты под реальные задачи.
+
+Контакты
+
+Website: https://www.qde-solution.com
+
+Phone: +998 77 400 55 00
+Email: sales@qde-solution.com
+
+License
+
+This project is developed by QDE Solutions.
